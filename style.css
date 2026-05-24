@@ -1,0 +1,208 @@
+.windows {
+    border: 1px solid #c59bd3;
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    margin: 20px;
+    border-radius: 10px;
+    background-color: #d0a8c8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: windows 1.5s linear infinite alternate;
+    box-shadow: 0 0 10px #00000070;
+
+}
+
+@keyframes windows {
+    0% {
+        transform: translateY(7px);
+    }
+
+}
+
+.windows:hover .windows__block {
+    opacity: 1;
+    transform: scaleY(1);
+    transform: translateY(-10px);
+}
+
+.windows__container {
+    width: 500px;
+    height: 70px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    margin: 20px;
+}
+
+.windows__text {
+    font-size: 35px;
+    z-index: 3;
+}
+
+.windows__green {
+    width: 10px;
+    height: 10px;
+    background-color: #28a312;
+    border-radius: 30px;
+    position: absolute;
+    right: 10px;
+    bottom: 7px;
+    border: 1px solid #ffffff;
+    animation: gren 1.3s linear infinite alternate;
+    z-index: 5;
+}
+
+@keyframes gren {
+    0% {
+        box-shadow: rgb(0, 0, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 10px #165c06;
+    }
+
+}
+
+.windows__block {
+    width: 300px;
+    height: 280px;
+    position: absolute;
+    border: 2px solid #f0f0f0;
+    right: 20px;
+    bottom: 100px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.5s;
+    opacity: 0;
+}
+
+.block__header {
+    width: 300px;
+    height: 70px;
+    background-color: #84108a;
+    position: absolute;
+    top: 0;
+    padding: 0 0 0 15px;
+}
+
+.header__h3 {
+    color: #ffffff;
+    position: absolute;
+    top: -5px;
+}
+
+.header__p {
+    color: #e9d9e9;
+    position: absolute;
+    bottom: 0;
+}
+
+.block__anim {
+    width: 50px;
+    height: 25px;
+    position: absolute;
+    display: flex;
+    top: 85px;
+    left: 15px;
+    border-radius: 30%;
+    align-items: center;
+    justify-content: center;
+    background-color: #e4e4e4;
+}
+
+.block__anim h2 {
+    font-size: 40px;
+    color: #2c0928;
+}
+
+.input {
+    position: absolute;
+    bottom: 80px;
+    resize: none;
+    border-radius: 10px;
+    border-color: #ffffff;
+    background-color: #f9f8f8;
+    margin: 0 0 0 20px;
+    width: 250px;
+    height: 60px;
+
+}
+
+.block__btn {
+    position: absolute;
+    bottom: 0;
+    border-color: #ab8daf;
+    background-color: #d285cc;
+    border-radius: 8px;
+    width: 250px;
+    height: 40px;
+    margin: 20px 20px 20px 20px;
+    color: #ffffff;
+}
+
+.windows__white {
+    width: 50px;
+    height: 50px;
+    border-radius: 70%;
+    background-color: #ffffff;
+    position: absolute;
+    bottom: 7px;
+
+}
+
+.anim__tochka-1 {
+    animation: one 0.7s linear infinite alternate;
+}
+
+@keyframes one {
+    0% {
+        transform: translateY(0);
+
+        color: #2c092893;
+    }
+
+    100% {
+        transform: translateY(-5px);
+        color: #2c0928;
+    }
+}
+
+.anim__tochka-2 {
+    animation: two 0.7s linear infinite alternate; 
+    animation-delay: 1s;
+}
+
+@keyframes two {
+    0% {
+        transform: translateY(0);
+
+        color: #2c092893;
+    }
+
+    100% {
+        transform: translateY(-5px);
+        color: #2c0928;
+    }
+}
+
+.anim__tochka-3 {
+    animation: three 0.7s linear infinite alternate;
+    animation-delay: 2s;
+}
+
+@keyframes three {
+    0% {
+        transform: translateY(0);
+
+        color: #2c092893;
+    }
+
+    100% {
+        transform: translateY(-5px);
+        color: #2c0928;
+    }
+}
